@@ -4,17 +4,17 @@ import myImage from "../../assets/my-image.jpg";
 
 function About() {
   const mySkills = [
-    "Html",
+    "HTML",
     "CSS",
     "Bootstrap",
-    "Javascript",
+    "JavaScript",
     "React",
     "Git",
-    "FireBase",
+    "Firebase",
     "GitHub",
-    "Responive Design",
-    "Web accessbility",
-    "NodeJs",
+    "Responsive Design",
+    "Web accessibility",
+    "Node.js",
   ];
 
   return (
@@ -24,22 +24,22 @@ function About() {
       <div className={classes["about-wrapper"]}>
         <div>
           <p>
-            Hello! My name is Sylvia, I love seeing
+            Hello! My name is Sylvia. I love seeing
             <span> functional and easygoing</span>
             <br />
             website with great user experience. I remember the first time <br />
-            i created a html page that links one to youtube in the browser.
-            <br /> A whole new world of possibilities appeared before my eyes
+            I created an HTML page that links one to YouTube in the browser.
+            <br /> A whole new world of possibilities appeared before my eyes.
           </p>
           <p>
             <span> Frontend development satisfies my need for creativity.</span>
           </p>
           <p>
-            I believe i have the quality of putting great attention to details.
+            I believe I pay close attention to detail.
             <br /> I love all the{" "}
             <span>little technical and aesthetics problems,</span>
             how it all <br />
-            comes together bit by bit
+            comes together bit by bit.
           </p>
           <div>
             <h3>Skills and tools</h3>
