@@ -38,7 +38,7 @@ function About() {
             I believe I pay close attention to detail.
             <br /> I love all the{" "}
             <span>little technical and aesthetics problems,</span>
-            how it all <br />
+           {" "} how it all <br />
             comes together bit by bit.
           </p>
           <div>
