@@ -104,7 +104,7 @@ const NavBar = () => {
           </Link>
           <a
             className={classes["resume"]}
-            href="https://drive.google.com/file/d/1KNsqnmbUJBJ_Fo9_ZaCsvY4gxp8unNDZ/view"
+            href="https://docs.google.com/document/d/1Bg_IZw3cRJzTgL4bW1tX07Mn1iQ8Xn1wtCHoI8VYRfQ/edit?usp=sharing"
             target="_blank"
             rel="noreferrer"
           >
