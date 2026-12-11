@@ -1,6 +1,6 @@
 import React from "react";
 import classes from "./Portfolio.module.css";
-import imge1 from "../../assets/rest-country.jpg";
+
 import IconGithub from "../../UI/Github";
 import myPortfolio from "../../portfolio.json";
 import IconShareBoxLine from "../../UI/LiveShare";
