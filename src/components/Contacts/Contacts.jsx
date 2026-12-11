@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import classes from "./Contacts.module.css";
 import IconScroll from "../../UI/Scroll";
-import { animateScroll as scroll } from "react-scroll";
+import {animateScroll as scroll } from "react-scroll";
 function Contacts() {
   const scrollToTop = () => {
     scroll.scrollToTop();
@@ -13,7 +13,7 @@ function Contacts() {
       <h2>Get in touch</h2>
       <p>
         I'm available for any freelance work, feel free to reach out and say
-        hello! I promise I don't bite 😉
+        hello!
       </p>
       <motion.a
         href="mailto:osinakusylvia@gmail.com?subject=my email address"
