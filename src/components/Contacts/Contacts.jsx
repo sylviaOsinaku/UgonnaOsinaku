@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import classes from "./Contacts.module.css";
 import IconScroll from "../../UI/Scroll";
-import { Link, animateScroll as scroll } from "react-scroll";
+import { animateScroll as scroll } from "react-scroll";
 function Contacts() {
   const scrollToTop = () => {
     scroll.scrollToTop();
